@@ -97,14 +97,6 @@ This project demonstrates practical applications of:
 
 Roshan Dahal
 
-Student | Artificial Intelligence
-
-GitHub: https://github.com/YOUR-USERNAME
-
-📄 License
-
-This project is licensed under the MIT License.
-
 ⸻
 
 ⭐ If you find this project interesting, consider giving the repository a star!
